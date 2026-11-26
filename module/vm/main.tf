@@ -32,7 +32,7 @@ resource "proxmox_virtual_environment_vm" "vm" {
   }
 
   operating_system {
-    type = "l26"
+    type = var.os_type
   }
 
   serial_device {}

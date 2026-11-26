@@ -41,3 +41,8 @@ variable "disk_interface" {
   type    = string
   default = "scsi0"
 }
+
+variable "os_type" {
+  type    = string
+  default = "l26"
+}
